@@ -14,8 +14,8 @@ Swipe-duel a transparent AI trading agent on real Polymarket odds; every
 forecast, gate, stake and pass is cited and hash-chained.
 
 ## Links (fill at submit)
-- Live demo: <deploy URL>
-- Repo: <repo URL>
+- Live demo: https://agungvg.github.io/oddspulse/
+- Repo: https://github.com/agungvg/oddspulse
 - Demo video: assets/demo.mp4 (26s)
 
 ## Description

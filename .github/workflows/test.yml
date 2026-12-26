@@ -1,0 +1,12 @@
+name: test
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node --test tests/agent.test.js
+      - run: python3 scripts/backtest.py
+      - run: python3 -c "import json; d=json.load(open('data/backtest.json')); assert d['agent']['trades']>0; print(d['agent'])"
