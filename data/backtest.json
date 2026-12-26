@@ -1,0 +1,279 @@
+{
+ "generated_from": "data-api.polymarket.com/v2/prices-history bucket_seconds=21600 (6h), last 120d",
+ "fetchedAt": "2026-12-26T01:37:24.064047+00:00",
+ "markets": 22,
+ "params": {
+  "stake": 200.0,
+  "cost_pct": 0.015,
+  "hold_days": 7,
+  "momentum_weight": 0.25,
+  "min_edge_pts": 2.5
+ },
+ "agent": {
+  "trades": 14,
+  "pnl": -121.15,
+  "roi_on_deployed_pct": -4.33,
+  "hit_rate_pct": 42.9,
+  "avg_pnl": -8.65,
+  "median_pnl": -0.37,
+  "max_drawdown": -190.03,
+  "best": 86.26,
+  "worst": -107.46
+ },
+ "baseline_always_yes": {
+  "trades": 14,
+  "pnl": -340.34,
+  "roi_on_deployed_pct": -12.15,
+  "hit_rate_pct": 28.6,
+  "avg_pnl": -24.31,
+  "median_pnl": -27.54,
+  "max_drawdown": -596.95,
+  "best": 183.67,
+  "worst": -139.71
+ },
+ "baseline_always_favorite": {
+  "trades": 14,
+  "pnl": -76.36,
+  "roi_on_deployed_pct": -2.73,
+  "hit_rate_pct": 42.9,
+  "avg_pnl": -5.45,
+  "median_pnl": -0.37,
+  "max_drawdown": -124.17,
+  "best": 86.26,
+  "worst": -107.46
+ },
+ "brier_agent_vs_7d_price": 0.0033,
+ "brier_market_vs_7d_price": 0.003,
+ "forecast_samples": 1686,
+ "equity_curve": [
+  [
+   1789862400,
+   13.67
+  ],
+  [
+   1792821600,
+   13.09
+  ],
+  [
+   1793275200,
+   12.93
+  ],
+  [
+   1794376800,
+   68.88
+  ],
+  [
+   1796126400,
+   64.78
+  ],
+  [
+   1796385600,
+   64.12
+  ],
+  [
+   1796450400,
+   -43.34
+  ],
+  [
+   1796472000,
+   -31.05
+  ],
+  [
+   1796601600,
+   -30.77
+  ],
+  [
+   1796644800,
+   -119.72
+  ],
+  [
+   1796882400,
+   -86.63
+  ],
+  [
+   1796904000,
+   -0.37
+  ],
+  [
+   1797314400,
+   -85.21
+  ],
+  [
+   1797357600,
+   -121.15
+  ]
+ ],
+ "sample_trades": [
+  {
+   "slug": "russia-military-action-against-eu-country-by-december-31-2026",
+   "t": 1789862400,
+   "side": "NO",
+   "entry": 0.78,
+   "exit": 0.845,
+   "forecast": 0.1716,
+   "pnl": 13.67
+  },
+  {
+   "slug": "nato-x-russia-military-clash-by-december-31-2026-244-538-582",
+   "t": 1792821600,
+   "side": "NO",
+   "entry": 0.825,
+   "exit": 0.835,
+   "forecast": 0.1252,
+   "pnl": -0.58
+  },
+  {
+   "slug": "houthis-capture-taiz-city-by-december-31",
+   "t": 1793275200,
+   "side": "NO",
+   "entry": 0.705,
+   "exit": 0.715,
+   "forecast": 0.2563,
+   "pnl": -0.16
+  },
+  {
+   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
+   "t": 1794376800,
+   "side": "YES",
+   "entry": 0.475,
+   "exit": 0.615,
+   "forecast": 0.5142,
+   "pnl": 55.95
+  },
+  {
+   "slug": "houthis-capture-taiz-city-by-december-31",
+   "t": 1796126400,
+   "side": "NO",
+   "entry": 0.91,
+   "exit": 0.905,
+   "forecast": 0.054,
+   "pnl": -4.1
+  },
+  {
+   "slug": "will-satoshi-move-any-bitcoin-by-june-30-2027",
+   "t": 1796385600,
+   "side": "NO",
+   "entry": 0.855,
+   "exit": 0.865,
+   "forecast": 0.0943,
+   "pnl": -0.66
+  },
+  {
+   "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
+   "t": 1796450400,
+   "side": "YES",
+   "entry": 0.6395,
+   "exit": 0.3055,
+   "forecast": 0.6837,
+   "pnl": -107.46
+  },
+  {
+   "slug": "will-bitcoin-reach-57pt5k-in-december-2026",
+   "t": 1796472000,
+   "side": "NO",
+   "entry": 0.785,
+   "exit": 0.845,
+   "forecast": 0.1664,
+   "pnl": 12.29
+  },
+  {
+   "slug": "russia-military-action-against-eu-country-by-december-31-2026",
+   "t": 1796601600,
+   "side": "NO",
+   "entry": 0.915,
+   "exit": 0.93,
+   "forecast": 0.0326,
+   "pnl": 0.28
+  },
+  {
+   "slug": "will-bitcoin-reach-52pt5k-in-december-2026",
+   "t": 1796644800,
+   "side": "YES",
+   "entry": 0.605,
+   "exit": 0.345,
+   "forecast": 0.6431,
+   "pnl": -88.95
+  },
+  {
+   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
+   "t": 1796882400,
+   "side": "YES",
+   "entry": 0.665,
+   "exit": 0.785,
+   "forecast": 0.7025,
+   "pnl": 33.09
+  },
+  {
+   "slug": "will-bitcoin-reach-55000-by-december-31-2026-from-december-9",
+   "t": 1796904000,
+   "side": "NO",
+   "entry": 0.605,
+   "exit": 0.875,
+   "forecast": 0.3519,
+   "pnl": 86.26
+  }
+ ],
+ "sensitivity_all_shown": [
+  {
+   "min_edge_pts": 1.5,
+   "hold_days": 3,
+   "trades": 34,
+   "pnl": -170.33
+  },
+  {
+   "min_edge_pts": 1.5,
+   "hold_days": 7,
+   "trades": 22,
+   "pnl": 143.71
+  },
+  {
+   "min_edge_pts": 1.5,
+   "hold_days": 14,
+   "trades": 15,
+   "pnl": -153.12
+  },
+  {
+   "min_edge_pts": 2.5,
+   "hold_days": 3,
+   "trades": 18,
+   "pnl": -196.16
+  },
+  {
+   "min_edge_pts": 2.5,
+   "hold_days": 7,
+   "trades": 14,
+   "pnl": -121.15
+  },
+  {
+   "min_edge_pts": 2.5,
+   "hold_days": 14,
+   "trades": 11,
+   "pnl": -87.17
+  },
+  {
+   "min_edge_pts": 3.5000000000000004,
+   "hold_days": 3,
+   "trades": 7,
+   "pnl": -44.57
+  },
+  {
+   "min_edge_pts": 3.5000000000000004,
+   "hold_days": 7,
+   "trades": 6,
+   "pnl": -10.94
+  },
+  {
+   "min_edge_pts": 3.5000000000000004,
+   "hold_days": 14,
+   "trades": 5,
+   "pnl": 63.49
+  }
+ ],
+ "limits": [
+  "Active markets only (survivorship bias)",
+  "7-day mark-to-market exit, not resolution",
+  "Flat 1.5% cost; no order-book depth simulation",
+  "Spread/liquidity live gates not in history, not simulated",
+  "Past performance does not predict future results"
+ ]
+}

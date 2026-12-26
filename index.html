@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OddsPulse — Beat the agent. Paper-trade prediction markets.</title>
+<meta name="description" content="Swipe-duel a transparent AI trading agent on real Polymarket odds. Paper only, every decision receipted, backtest shown with its limits.">
+<link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="ticker" aria-hidden="true"><div id="tickerTrack">loading real odds…</div></div>
+<header>
+  <a class="brand" href="#"><img src="assets/logo.svg" alt="" width="34" height="34"> OddsPulse</a>
+  <nav><a href="#duel">Duel</a><a href="#agent">Agent</a><a href="#backtest">Backtest</a><a href="#how">How</a></nav>
+  <span id="feedBadge" class="badge">connecting…</span>
+</header>
+
+<section class="hero" id="duel">
+  <div class="hero-copy">
+    <p class="kicker">AI TRADING AGENT · PREDICTION MARKETS · PAPER ONLY</p>
+    <h1>Beat<br>the agent.</h1>
+    <p class="lede">Real Polymarket odds. You swipe YES or NO. Then the agent shows its forecast, its reasons, and the stake its risk rules allow — or why it passes. Ten cards. No wallet, no real money.</p>
+    <div class="proof">
+      <div><b id="proofMarkets">—</b><span>live markets scanned</span></div>
+      <div><b id="proofTrades">—</b><span>backtest trades</span></div>
+      <div><b id="proofBrier">—</b><span>agent Brier vs market</span></div>
+    </div>
+    <div class="scoreboard">
+      <div>YOU <b id="scoreYou">0</b></div><div>AGENT <b id="scoreAgent">0</b></div>
+      <div>STREAK <b id="scoreStreak">0</b></div><div>CARD <b id="scoreCard">1/10</b></div>
+    </div>
+    <p class="fine">Scoring: edge points captured vs the agent's own forecast (the referee is disclosed, not hidden). Real settlement needs resolution — this is a 60-second skill check, not a payout.</p>
+  </div>
+
+  <div class="duel">
+    <div id="cardStack" class="stack"><div class="card loading">Fetching real odds…</div></div>
+    <div class="controls">
+      <button id="btnNo" class="btn no">← NO</button>
+      <button id="btnPass" class="btn pass">PASS</button>
+      <button id="btnYes" class="btn yes">YES →</button>
+    </div>
+    <div id="reveal" class="reveal" aria-live="polite"></div>
+    <div class="row">
+      <button id="btnShare" class="btn ghost" hidden>Download share card (PNG)</button>
+      <button id="btnRestart" class="btn ghost" hidden>Play again</button>
+    </div>
+  </div>
+</section>
+
+<section id="agent">
+  <h2><span>01</span> The agent, in the open</h2>
+  <p class="sub">Same code that powers the duel (<code>agent.js</code>, unit-tested). It trades paper money only when edge survives costs, spread and liquidity gates — and it would rather pass than force a trade.</p>
+  <div class="row wrap">
+    <button id="btnRun" class="btn yes">Run agent on all markets</button>
+    <label class="kill"><input type="checkbox" id="killSwitch"> Kill switch</label>
+    <span class="fine">Bankroll $10,000 paper · max 2% / trade · quarter-Kelly · max 10 open · −5% daily stop</span>
+  </div>
+  <div id="agentOut" class="grid"></div>
+  <h3>Receipt chain <span class="fine">(SHA-256, each decision chained to the last — tamper-evident, pre-committed)</span></h3>
+  <ol id="receipts" class="receipts"><li class="fine">No decisions yet. Run the agent.</li></ol>
+</section>
+
+<section id="backtest">
+  <h2><span>02</span> Backtest, with its limits printed</h2>
+  <p class="sub" id="btMeta">Loading real price history results…</p>
+  <div id="btStats" class="grid"></div>
+  <svg id="btCurve" viewBox="0 0 720 220" role="img" aria-label="Cumulative paper PnL curve"></svg>
+  <div class="limits"><h3>What this backtest does NOT prove</h3><ul id="btLimits"></ul></div>
+</section>
+
+<section id="how">
+  <h2><span>03</span> How it decides</h2>
+  <div class="grid three">
+    <article><h3>Forecast</h3><p>Market price + damped 1-day momentum (underreaction bet) + a small favorite–longshot correction. Every adjustment is listed on the card. No black box, no invented news.</p></article>
+    <article><h3>Gate</h3><p>Trade only if edge ≥ 2.5pts after assumed cost, spread ≤ 3pts, liquidity ≥ $10k, price inside 3–97%. Most markets fail. Passing is the strategy's main move.</p></article>
+    <article><h3>Size &amp; stop</h3><p>Quarter-Kelly, hard-capped at 2% of bankroll per trade, 10 open max, −5% daily loss stop, kill switch. Paper only — connecting real execution is a custody decision, not a demo feature.</p></article>
+  </div>
+</section>
+
+<footer>
+  <p>OddsPulse — built for the growic Prediction Markets Hackathon, AI Trading track (22–24 Feb 2027). Market data: Polymarket public Gamma + Data APIs, read-only. Not financial advice. No real-money trading, no wallet, no custody.</p>
+</footer>
+<script src="agent.js"></script>
+<script src="app.js"></script>
+</body></html>
